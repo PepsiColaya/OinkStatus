@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="OinkStatus icon">
+  <rect x="10" y="10" width="236" height="236" rx="56" fill="#2C2C2A"/>
+  <path d="M80,50 L80,182 L112,152 L134,202 L160,190 L138,142 L178,142 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round"/>
+  <circle cx="188" cy="186" r="42" fill="#2C2C2A"/>
+  <circle cx="188" cy="186" r="30" fill="#639922"/>
+  <circle cx="180" cy="174" r="8" fill="#FFFFFF" fill-opacity="0.63"/>
+</svg>

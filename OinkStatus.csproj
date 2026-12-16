@@ -10,6 +10,7 @@
     <AssemblyName>OinkStatus</AssemblyName>
     <RootNamespace>OinkStatus</RootNamespace>
     <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>app.ico</ApplicationIcon>
     <LangVersion>latest</LangVersion>
     <Version>1.0.0</Version>
     <SatelliteResourceLanguages>zh-Hans</SatelliteResourceLanguages>

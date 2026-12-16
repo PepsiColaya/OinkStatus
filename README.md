@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/icon.svg" width="88" height="88" alt="OinkStatus icon"></p>
+
 # OinkStatus
 
 Oink 网络状态的桌面实时提示小工具（Windows / .NET 8 WPF）。只读 Oink 的日志与探测对端端口，在鼠标旁或桌面固定位置实时显示「直连 / 重连中 / 已断开 / 已暂停 / 未运行」，断线时第一时间可见。
