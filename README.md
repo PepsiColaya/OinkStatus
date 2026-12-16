@@ -2,6 +2,8 @@
 
 # OinkStatus
 
+**简体中文** | [English](README.en.md)
+
 Oink 网络状态的桌面实时提示小工具（Windows / .NET 8 WPF）。只读 Oink 的日志与探测对端端口，在鼠标旁或桌面固定位置实时显示「直连 / 重连中 / 已断开 / 已暂停 / 未运行」，断线时第一时间可见。
 
 > 非 Oink 官方项目，不修改、不注入 Oink，只做旁路观测。已针对 Oink 0.3.7 验证。
@@ -101,6 +103,14 @@ dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=
 | `ShowLatency` | `true` | 是否显示毫秒数 |
 | `ShowDisconnects` | `true` | 是否显示今日断线次数 |
 | `Autostart` | `true` | 开机自启（HKCU Run） |
+
+## 相关项目
+
+- [oinkvm/oink](https://github.com/oinkvm/oink) — 本工具为其编写的非官方辅助工具，只读其日志与端口探测，不修改 Oink。
+
+## 许可证
+
+[MIT](LICENSE)
 
 ## 兼容性与注意事项
 
