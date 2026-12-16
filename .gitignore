@@ -1,0 +1,10 @@
+bin/
+obj/
+publish/
+publish-fd/
+publish-fd-new/
+dist/
+tools/
+.vs/
+*.user
+dump*.txt

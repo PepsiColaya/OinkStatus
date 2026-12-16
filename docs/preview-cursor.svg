@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="366" viewBox="0 0 680 366" role="img" aria-label="OinkStatus 跟随鼠标模式各状态示意图（测试数据）">
+  <defs>
+    <style>
+      text { font-family: "Microsoft YaHei UI", "PingFang SC", "Noto Sans CJK SC", "Segoe UI", sans-serif; }
+    </style>
+    <g id="cursor">
+      <path d="M0,0 L0,15 L3.8,11.4 L6.4,17 L8.6,16 L6,10.4 L10.6,10.4 Z" fill="#2C2C2A" stroke="#FFFFFF" stroke-width="1.2" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <rect x="0.5" y="0.5" width="679" height="365" rx="14" fill="#F4F3EF" stroke="#E3E1D9"/>
+  <text x="28" y="34" font-size="14" font-weight="500" fill="#2C2C2A">OinkStatus · 跟随鼠标模式</text>
+  <text x="652" y="34" font-size="12" fill="#5F5E5A" text-anchor="end">示意图 · 测试数据</text>
+
+  <use href="#cursor" transform="translate(40,79) scale(1.1)"/>
+  <rect x="70" y="76" width="136" height="34" rx="17" fill="#FFFFFF" stroke="#26000000" stroke-width="0.5"/>
+  <circle cx="88" cy="93" r="4" fill="#639922"/>
+  <text x="99" y="93" font-size="12.5" font-weight="500" fill="#2C2C2A" dominant-baseline="central">2.5 ms · 断线 2</text>
+  <text x="232" y="93" font-size="12" fill="#5F5E5A" dominant-baseline="central">连接正常，数字是到对端 47470 端口的 TCP 探测延迟</text>
+
+  <use href="#cursor" transform="translate(40,137) scale(1.1)"/>
+  <rect x="70" y="134" width="102" height="34" rx="17" fill="#FFFFFF" stroke="#26000000" stroke-width="0.5"/>
+  <circle cx="88" cy="151" r="4" fill="#BA7517"/>
+  <text x="99" y="151" font-size="12.5" font-weight="500" fill="#2C2C2A" dominant-baseline="central">重连中 3s</text>
+  <text x="232" y="151" font-size="12" fill="#5F5E5A" dominant-baseline="central">链路断开，Oink 正在重新拨号（琥珀色呼吸闪烁）</text>
+
+  <use href="#cursor" transform="translate(40,195) scale(1.1)"/>
+  <rect x="70" y="192" width="110" height="34" rx="17" fill="#FFFFFF" stroke="#26000000" stroke-width="0.5"/>
+  <g transform="translate(81,201)" fill="none" stroke="#E24B4A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5.5,4.2 H4.2 A2.9,2.9 0 0 0 4.2,10 H5.5"/>
+    <path d="M9.5,4.2 H10.8 A2.9,2.9 0 0 1 10.8,10 H9.5"/>
+    <path d="M11.4,2.8 L3.6,12.2"/>
+  </g>
+  <text x="104" y="209" font-size="12.5" font-weight="500" fill="#A32D2D" dominant-baseline="central">已断开 8s</text>
+  <text x="232" y="209" font-size="12" fill="#5F5E5A" dominant-baseline="central">离线超过 20 秒仍未恢复</text>
+
+  <use href="#cursor" transform="translate(40,253) scale(1.1)"/>
+  <rect x="70" y="250" width="92" height="34" rx="17" fill="#FFFFFF" stroke="#26000000" stroke-width="0.5"/>
+  <g transform="translate(81,259)" fill="#888780">
+    <rect x="4" y="3.5" width="2.4" height="8" rx="0.8"/>
+    <rect x="8.6" y="3.5" width="2.4" height="8" rx="0.8"/>
+  </g>
+  <text x="104" y="267" font-size="12.5" font-weight="500" fill="#5F5E5A" dominant-baseline="central">已暂停</text>
+  <text x="232" y="267" font-size="12" fill="#5F5E5A" dominant-baseline="central">Oink 共享被暂停（暂停热键或界面暂停）</text>
+
+  <use href="#cursor" transform="translate(40,311) scale(1.1)"/>
+  <rect x="70" y="308" width="118" height="34" rx="17" fill="#FFFFFF" stroke="#26000000" stroke-width="0.5"/>
+  <circle cx="88" cy="325" r="4" fill="#888780"/>
+  <text x="99" y="325" font-size="12.5" font-weight="500" fill="#2C2C2A" dominant-baseline="central">Oink 未运行</text>
+  <text x="232" y="325" font-size="12" fill="#5F5E5A" dominant-baseline="central">本机 Oink 进程未启动</text>
+</svg>

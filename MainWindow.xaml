@@ -1,0 +1,68 @@
+<Window x:Class="OinkStatus.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:OinkStatus"
+        Title="OinkStatus"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        ShowInTaskbar="False"
+        ShowActivated="False"
+        ResizeMode="NoResize"
+        SizeToContent="WidthAndHeight"
+        Topmost="True"
+        Focusable="False"
+        FontFamily="Microsoft YaHei UI, Segoe UI"
+        UseLayoutRounding="True"
+        SnapsToDevicePixels="True">
+    <Grid x:Name="Root" Margin="8">
+        <Border x:Name="Pill"
+                CornerRadius="17"
+                Background="#FFFFFF"
+                BorderBrush="#22000000"
+                BorderThickness="1"
+                Padding="11,6,12,6"
+                Visibility="Collapsed">
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                <Ellipse x:Name="PillDot" Width="9" Height="9" VerticalAlignment="Center" />
+                <TextBlock x:Name="PillState" Margin="7,0,0,0" FontSize="13" FontWeight="SemiBold"
+                           Foreground="#2C2C2A" VerticalAlignment="Center" />
+                <TextBlock x:Name="PillLatency" Margin="6,0,0,0" FontSize="12"
+                           Foreground="#5F5E5A" VerticalAlignment="Center" />
+                <Rectangle x:Name="PillSep" Width="1" Height="13" Fill="#1F000000" Margin="10,0" VerticalAlignment="Center" />
+                <TextBlock x:Name="PillDetail" FontSize="12" Foreground="#5F5E5A" VerticalAlignment="Center" />
+                <local:Sparkline x:Name="PillSpark" Width="54" Height="16" Margin="10,0,0,0" VerticalAlignment="Center" />
+            </StackPanel>
+        </Border>
+
+        <Border x:Name="CursorPill"
+                CornerRadius="12"
+                Background="#FFFFFF"
+                BorderBrush="#26000000"
+                BorderThickness="1"
+                Padding="7,3,9,3"
+                Visibility="Collapsed">
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                <Ellipse x:Name="CursorDot" Width="8" Height="8" VerticalAlignment="Center" />
+                <Path x:Name="CursorBroken"
+                      Width="15" Height="15"
+                      Stroke="#E24B4A"
+                      StrokeThickness="1.6"
+                      StrokeStartLineCap="Round"
+                      StrokeEndLineCap="Round"
+                      StrokeLineJoin="Round"
+                      Visibility="Collapsed"
+                      VerticalAlignment="Center"
+                      Data="M5.5,4.2 H4.2 A2.9,2.9 0 0 0 4.2,10 H5.5 M9.5,4.2 H10.8 A2.9,2.9 0 0 1 10.8,10 H9.5 M11.4,2.8 L3.6,12.2" />
+                <Path x:Name="CursorPause"
+                      Width="15" Height="15"
+                      Fill="#888780"
+                      Visibility="Collapsed"
+                      VerticalAlignment="Center"
+                      Data="M4,3.5 H6.4 V11.5 H4 Z M8.6,3.5 H11 V11.5 H8.6 Z" />
+                <TextBlock x:Name="CursorText" Margin="5,0,0,0" FontSize="12" FontWeight="Medium"
+                           Foreground="#2C2C2A" VerticalAlignment="Center" />
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

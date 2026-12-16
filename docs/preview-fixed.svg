@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="240" viewBox="0 0 680 240" role="img" aria-label="OinkStatus 固定悬浮模式示意图（测试数据）">
+  <defs>
+    <style>
+      text { font-family: "Microsoft YaHei UI", "PingFang SC", "Noto Sans CJK SC", "Segoe UI", sans-serif; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="679" height="239" rx="14" fill="#F4F3EF" stroke="#E3E1D9"/>
+  <text x="28" y="34" font-size="14" font-weight="500" fill="#2C2C2A">OinkStatus · 固定悬浮模式</text>
+  <text x="652" y="34" font-size="12" fill="#5F5E5A" text-anchor="end">示意图 · 测试数据</text>
+
+  <rect x="150" y="62" width="380" height="42" rx="21" fill="#FFFFFF" stroke="#26000000" stroke-width="0.5"/>
+  <circle cx="172" cy="83" r="4.5" fill="#639922"/>
+  <text x="184" y="83" font-size="13" font-weight="600" fill="#2C2C2A" dominant-baseline="central">直连</text>
+  <text x="220" y="83" font-size="12" fill="#5F5E5A" dominant-baseline="central">12 ms</text>
+  <line x1="272" y1="74" x2="272" y2="92" stroke="#1F000000" stroke-width="1"/>
+  <text x="284" y="83" font-size="12" fill="#5F5E5A" dominant-baseline="central">今日断线 2 次</text>
+  <polyline points="392,87 401,84 410,88 419,81 428,85 437,79 446,83 455,80 464,85 473,82 482,84 491,81" fill="none" stroke="#639922" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="150" y="124" width="380" height="42" rx="21" fill="#FFFFFF" stroke="#26000000" stroke-width="0.5"/>
+  <circle cx="172" cy="145" r="4.5" fill="#E24B4A"/>
+  <text x="184" y="145" font-size="13" font-weight="600" fill="#2C2C2A" dominant-baseline="central">已断开</text>
+  <text x="232" y="145" font-size="12" fill="#5F5E5A" dominant-baseline="central">心跳超时 · 今日断线 2 次</text>
+
+  <text x="340" y="206" font-size="12" fill="#5F5E5A" text-anchor="middle">可拖动到任意位置，支持透明度、大小、锁定位置与鼠标穿透</text>
+</svg>
