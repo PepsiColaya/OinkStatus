@@ -56,19 +56,34 @@ Oink 日志 tail ──┐
 2. **`%LOCALAPPDATA%\Oink\addresses.json`**：对端候选 `ipv4:port`，用于每秒 TCP 连接探测延迟与丢包
 3. **进程 `oink`**：判断 Oink 是否在运行
 
-## 构建
+## 运行方式
 
-需要 .NET 8 SDK（Windows）：
+系统要求：64 位 Windows 10 (1809+) / Windows 11。
+
+### 方式一：下载便携包（普通用户）
+
+到 [Releases](../../releases) 下载 `OinkStatus-portable-win-x64.zip`，解压到任意目录，双击 `OinkStatus.exe` 即可。自包含单文件，**无需安装 .NET 运行时**。
+
+### 方式二：从源码运行（需要 .NET 8 SDK）
+
+前置：安装 [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)（自带 .NET 8 Desktop Runtime）。
 
 ```powershell
-# 框架依赖版（约 200KB，目标机需安装 .NET 8 Desktop Runtime，内存占用更低）
+git clone https://github.com/PepsiColaya/OinkStatus.git
+cd OinkStatus
+
+# 直接运行（首次会自动还原依赖并编译，随后弹出悬浮窗，无控制台窗口）
+dotnet run -c Release
+
+# 或发布成单个 exe（二选一）
+# 1) 框架依赖版：约 200KB，目标机需已装 .NET 8 Desktop Runtime，内存占用更低
 dotnet publish -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -o publish-fd
 
-# 自包含单文件版（约 66MB，无需安装任何运行时）
+# 2) 自包含单文件版：约 66MB，免运行时
 dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:EnableCompressionInSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o publish
 ```
 
-系统要求：64 位 Windows 10 (1809+) / Windows 11。
+说明：项目没有任何第三方 NuGet 依赖，只用到 .NET 8 自带的 WPF / WinForms；首次 `restore` 和发布需要联网下载对应运行包，或本机 SDK 已有缓存。发布产物在 `publish-fd\OinkStatus.exe` 或 `publish\OinkStatus.exe`。
 
 ## 配置项（`%LOCALAPPDATA%\OinkStatus\config.json`）
 
